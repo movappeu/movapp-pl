@@ -1,0 +1,9 @@
+# *
+User-agent: *
+Allow: /
+
+# Host
+Host: https://pl.movapp.eu
+
+# Sitemaps
+Sitemap: https://pl.movapp.eu/sitemap.xml
